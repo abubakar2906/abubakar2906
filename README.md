@@ -13,7 +13,7 @@ Software engineer at [Bachs](https://bachs.io). I build production AI agents, MC
 
 - **[Intact](https://intact-bench.vercel.app)** is an open benchmark for AI agents that move money. Its payment tools fail like real ones, and agents are graded on the final ledger, not on what they say. 700 published trials, every transcript public. With no hint, 4 open models paid twice in 81 of 200 runs.
 - **[Tend](https://asktend.io)** is a consumer AI assistant you text. I co-founded it and built it in 28 days. Money moves only on the user's own tap.
-- **Open source:** merged PRs in [Radius](https://github.com/sandbox-technologies/radius) (YC F25), and a Windows installer fix in OpenWork.
+- **Open source:** merged PRs in [Radius](https://github.com/sandbox-technologies/radius) (YC F25), and a [Windows installer fix](https://github.com/different-ai/openwork/pull/8357) in [OpenWork](https://github.com/different-ai/openwork) (YC).
 - **Earlier:** [hooklens](https://github.com/abubakar2906/hooklens), a webhook gateway for payment providers, and [Payment Playground](https://github.com/abubakar2906/payment-playground), a simulated payment flow with a double-entry ledger.
 
 ## Writing
